@@ -8,3 +8,7 @@ function guardar() {
 function mostrarMensaje(texto) {
   document.getElementById("mensaje").textContent = texto;
 }
+document.getElementById("btn-logout").addEventListener("click", function () {
+  sessionStorage.removeItem("sesionActiva");
+  window.location.href = "login.html";
+});

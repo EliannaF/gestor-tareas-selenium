@@ -5,10 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gestor de Tareas</title>
   <link rel="stylesheet" href="css/estilos.css">
+  <script>
+  if (sessionStorage.getItem("sesionActiva") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
 </head>
 <body>
   <main>
     <h1>Gestor de Tareas</h1>
+    <button type="button" id="btn-logout">Cerrar sesión</button>
     <form id="formulario">
       <input type="text" id="texto" placeholder="Escribe una tarea">
       <button type="submit">Agregar</button>
